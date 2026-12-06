@@ -11,5 +11,5 @@ It is not stored in the page, browser, or this repository.
 Searching the repo for "AIza" returns no result.
 
 ## Links
-- Live site: https://username.github.io/ask-the-truck/
-- proxy-key: https://proxy-key-abcd.onrender.com
+- Live site: https://rja87sd.github.io/ask-the-truck/
+- proxy-key: https://proxy-key-a3lh.onrender.com/
